@@ -130,7 +130,7 @@ The first step is to create a folder for our programs and add the RISCV compiler
 **mkdir apps**
 ```
 
-## Hello World
+## Example 1. Hello World
 
 Write the program you want to execute, in this case hello world:
 
