@@ -218,9 +218,6 @@ Requesting system poweroff
 [    5.090000] reboot: Power down
 ```
 
-⚠ **Note**: If you modify any of the table's properties, you'll need to adjust the above formulas accordingly. 
-
-# Compile and execute a RISCV program in bare metal
 
 ```jsx
 
