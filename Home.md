@@ -200,12 +200,11 @@ Execute booting
 ```jsx
 ~/Documents/cic-riscv-training/tools/busybox-1.21.1$ **../bin/spike +disk=root.bin bbl vmlinux**
 ```
-
+```jsx
 Apagar el sistema.
 
 <aside>
 💡 It is very important to turn off the system, otherwise, it won't boot again.
-
 </aside>
 
 ```jsx
@@ -218,7 +217,3 @@ Requesting system poweroff
 [    5.090000] reboot: Power down
 ```
 
-
-```jsx
-
-```
