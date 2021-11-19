@@ -17,28 +17,28 @@ For this version of RISCV, Spike simulator is contained in the same proyect of t
 
 ```jsx
 ~/Documentos$ 
-**mkdir cic-riscv-training**
+mkdir cic-riscv-training
 
 ~/Documentos$ 
-**cd cic-riscv-training**
+cd cic-riscv-training
 
 ~/Documentos/cic-riscv-training$ 
-**git clone https://github.com/lowRISC/lowrisc-chip.git --branch=untether-v0.2**
+git clone https://github.com/lowRISC/lowrisc-chip.git --branch=untether-v0.2
 
 ~/Documentos/cic-riscv-training$ 
-**cd lowrisc-chip/**
+cd lowrisc-chip/
 
 ~/Documentos/cic-riscv-training$ 
-**mkdir tools**
+mkdir tools
 
 ~/Documentos/cic-riscv-training$ 
-**export RISCV=$PWD/tools**
+export RISCV=$PWD/tools
 
 ~/Documentos/cic-riscv-training$ 
-**cd lowrisc-chip/riscv-tools/**
+cd lowrisc-chip/riscv-tools/
 
 ~/Documentos/cic-riscv-training/lowrisc-chip/riscv-tools$  
-**git submodule update --init –recursive**
+git submodule update --init –recursive
 ```
 
 Compile the tools using the [build.sh](http://build.sh) script.
@@ -46,20 +46,20 @@ Compile the tools using the [build.sh](http://build.sh) script.
 ```jsx
 
 ~/Documentos/cic-riscv-training/lowrisc-chip/riscv-tools$  
-**./build.sh --prefix=$RISCV**
+./build.sh --prefix=$RISCV
 ```
 
 Run spike to check the correct installation path and compilation.
 
 ```jsx
 ~/Documents/cic-riscv-training/lowrisc-chip/riscv-tools$  
-**cd ../..** 
+cd ../..
  
 ~/Documents/cic-riscv-training$  
-**cd tools/** 
+cd tools/
 
 ~/Documents/cic-riscv-training/tools$  
-**./bin/spike**
+./bin/spike
 ```
 
 We have to obtain the next output.
