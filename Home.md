@@ -37,50 +37,13 @@ For this version of RISCV, Spike simulator is contained in the same proyect of t
 ~/Documentos/cic-riscv-training$ 
 **cd lowrisc-chip/riscv-tools/**
 
-~/Documentos/cic-riscv-training/lowrisc-chip$ 
-**git submodule update --init riscv-tools/**
-```
-
-If we did it correctly we are going to observe something like this:
-
-```jsx
-Submodule 'riscv-tools' (https://github.com/lowRISC/riscv-tools.git) registered for path 'riscv-tools' 
-Cloning into 'riscv-tools'... 
-remote: Enumerating objects: 1470, done. 
-remote: Total 1470 (delta 0), reused 0 (delta 0), pack-reused 1470 
-Receiving objects: 100% (1470/1470), 328.39 KiB | 0 bytes/s, done. 
-Resolving deltas: 100% (768/768), done. 
-Submodule path 'riscv-tools': checked out 'e747f1500658ab7f765e3f697023753fa400431a'
-```
-
-Update the submodules inside the riscv-tools.
-
-```jsx
-~/Documentos/cic-riscv-training/lowrisc-chip$ 
-**cd riscv-tools/**
-
 ~/Documentos/cic-riscv-training/lowrisc-chip/riscv-tools$  
 **git submodule update --init –recursive**
-```
-
-Define the root where you want to install the tools and assign the addres to the variable RISCV, for example:
-
-```jsx
-~/Documentos/cic-riscv-training/lowrisc-chip/riscv-tools$  
-**cd ../..** 
- 
-~/Documentos/cic-riscv-training$  
-**mkdir tools** 
-
-~/Documentos/cic-riscv-training$  
-**export RISCV=$PWD/tools**
 ```
 
 Compile the tools using the [build.sh](http://build.sh) script.
 
 ```jsx
-~/Documentos/cic-riscv-training$  
-**cd lowrisc-chip/riscv-tools/** 
 
 ~/Documentos/cic-riscv-training/lowrisc-chip/riscv-tools$  
 **./build.sh --prefix=$RISCV**
