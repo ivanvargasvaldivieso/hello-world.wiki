@@ -87,10 +87,10 @@ The first step is to create a folder for our programs and add the RISCV compiler
 
 ```jsx
 ~/Documents/cic-riscv-training$
-**export PATH="$RISCV/bin:$PATH"**
+export PATH="$RISCV/bin:$PATH"
 
 ~/Documents/cic-riscv-training$ 
-**mkdir apps**
+mkdir apps
 ```
 
 ## Example 1. Hello World
@@ -99,7 +99,7 @@ Write the program you want to execute, in this case hello world:
 
 ```jsx
 ~/Documents/cic-riscv-training$ 
-**vim apps/hello.c**
+vim apps/hello.c
 
 ```
 
@@ -115,14 +115,14 @@ Compile the program
 
 ```jsx
 ~/Documents/cic-riscv-training$ 
-**riscv64-unknown-elf-gcc -o apps/hello.exe apps/hello.c**
+riscv64-unknown-elf-gcc -o apps/hello.exe apps/hello.c
 ```
 
 Execute the program using spike and the proxy kernel.
 
 ```jsx
 ~/Documents/cic-riscv-training$ 
-**spike pk apps/hello.exe** 
+spike pk apps/hello.exe 
 
 Helloworld!
 ```
@@ -191,14 +191,17 @@ echo $?
 Compile BusyBox
 
 ```jsx
-~/Documents/cic-riscv-training/tools$ **cd busybox-1.21.1/**
-~/Documents/cic-riscv-training/tools/busybox-1.21.1$ **make**
+~/Documents/cic-riscv-training/tools$ 
+cd busybox-1.21.1/
+~/Documents/cic-riscv-training/tools/busybox-1.21.1$ 
+make
 ```
 
 Execute booting
 
 ```jsx
-~/Documents/cic-riscv-training/tools/busybox-1.21.1$ **../bin/spike +disk=root.bin bbl vmlinux**
+~/Documents/cic-riscv-training/tools/busybox-1.21.1$ 
+../bin/spike +disk=root.bin bbl vmlinux
 ```
 
 Apagar el sistema.
