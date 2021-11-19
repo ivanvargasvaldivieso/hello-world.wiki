@@ -148,7 +148,44 @@ void main()
         printf("0 is neither positive nor negative\n");
 }
 ```
+## Example 3. ASM program
 
+Step 1. Create a file named hello_asm.S
+
+```jsx
+.global _start
+
+_start: addi a0, x0, 1
+        la   a1, helloworld
+        addi a2, x0, 13
+        addi a7, x0, 64
+        ecall
+        addi a0, x0, 42
+        addi a7, x0, 93
+        ecall
+
+.data
+helloworld:
+        .ascii "helloworld!"
+```
+Step 2. Compile the program
+```jsx
+~/Documents/cic-riscv-training$ 
+riscv64-unknown-elf-gcc -c apps/hello_asm.S
+
+~/Documents/cic-riscv-training$ 
+riscv64-unknown-elf-ld hello_asm.o
+```
+Step 3. Execute the program
+```jsx
+~/Documents/cic-riscv-training$ 
+spike pk a.out
+```
+Step 4. We can print the last value of the register a0
+```jsx
+~/Documents/cic-riscv-training$ 
+echo $?
+```
 # Boot Linux in Spike
 
 Compile BusyBox
