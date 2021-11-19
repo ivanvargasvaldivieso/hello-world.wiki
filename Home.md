@@ -193,6 +193,7 @@ Compile BusyBox
 ```jsx
 ~/Documents/cic-riscv-training/tools$ 
 cd busybox-1.21.1/
+
 ~/Documents/cic-riscv-training/tools/busybox-1.21.1$ 
 make
 ```
